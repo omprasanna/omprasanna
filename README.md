@@ -12,7 +12,7 @@
 <!-- UNIFIED TYPING HERO -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3800&pause=1200&color=00F5FF&center=true&vCenter=true&width=520&height=48&lines=Hey+there%2C+I'm+Om!+%F0%9F%91%8B;Passionate+Web+Developer+%F0%9F%92%BB;Manga%2C+Manhwa+%26+Anime+Aficionado+%F0%9F%93%96;Tinkering+with+modern+web+tech+%E2%9A%A1" alt="Om's Dynamic Typing Bio" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3800&pause=1200&color=00F5FF&center=true&vCenter=true&width=820&height=38&lines=Hey+there%2C+I'm+Om!+%F0%9F%91%8B;Passionate+Web+Developer+%F0%9F%92%BB;Manga%2C+Manhwa+%26+Anime+Aficionado+%F0%9F%93%96;Tinkering+with+modern+web+tech+%E2%9A%A1" alt="Om's Dynamic Typing Bio" />
   </a>
 </p>
 
