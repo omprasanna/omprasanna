@@ -179,7 +179,7 @@
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Chat" />
   </a>
   &nbsp;&nbsp;
-  <a href="mailto:omprasannasahoo@gmail.com" target="_blank" rel="noopener noreferrer">
+  <a href="mailto:omprasannasahoo181@gmail.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Om" />
   </a>
 </div>
