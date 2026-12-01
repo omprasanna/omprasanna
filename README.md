@@ -54,6 +54,98 @@
 
 ---
 
+### 🚀 Projects
+
+<!-- ================= FEATURED PROJECT : ANITRACKER ================= -->
+<p align="center">
+  <sub><b>FEATURED BUILD</b></sub>
+</p>
+
+<p align="center">
+  <a href="https://www.anitracker.me" target="_blank" rel="noopener noreferrer">
+    <img src="https://www.anitracker.me/anitracker-icon.png" width="110" alt="AniTracker logo" />
+  </a>
+</p>
+
+<h3 align="center">
+  AniTracker
+  &nbsp;
+  <a href="https://www.anitracker.me" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LIVE-3DDC97?style=flat-square&amp;labelColor=0F172B" alt="Live" />
+  </a>
+</h3>
+
+<p align="center">
+  <b>Your anime &amp; manga universe — tracked, ranked, and shared.</b><br />
+  <sub>A full-stack companion for anime, manga, manhwa &amp; manhua fans.</sub>
+</p>
+
+<p align="center">
+  Never lose your place again. AniTracker keeps every episode and chapter in sync,
+  surfaces the season's best with curated charts, lets you compare taste with friends,
+  and brings the fandom together in a live community hub — all wrapped in a sleek,
+  dark, multilingual interface.
+</p>
+
+<p align="center">
+  <a href="https://www.anitracker.me" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Visit_AniTracker.me-FF3355?style=for-the-badge&amp;logo=vercel&amp;logoColor=white&amp;labelColor=0F172B" alt="Visit AniTracker" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/-Anime%20%C2%B7%20Manga%20%C2%B7%20Manhwa-0F172B?style=flat-square&amp;label=TRACK&amp;labelColor=FF3355" alt="Track anime, manga and manhwa" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/-Seasonal%20Charts-0F172B?style=flat-square&amp;label=DISCOVER&amp;labelColor=3DDC97" alt="Discover seasonal charts" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/-List%20%26%20Taste%20Match-0F172B?style=flat-square&amp;label=COMPARE&amp;labelColor=FFB703" alt="Compare lists and taste" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/-Forum%20%C2%B7%20Reviews%20%C2%B7%20Live%20Feed-0F172B?style=flat-square&amp;label=COMMUNITY&amp;labelColor=4FB8FF" alt="Forum, reviews and live feed" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
+</p>
+
+<details>
+  <summary><b>🔎 Peek inside the build</b></summary>
+  <br />
+
+| ✨ Module | What it does |
+| :--- | :--- |
+| 📺 **My Tracking Lists** | Add anime, manga, manhwa and manhua, then track episode &amp; chapter progress in one clean shelf. |
+| 🧭 **Discover Hub** | Current, previous and upcoming seasonals, plus the most popular titles across every format. |
+| 🔥 **Live Desk &amp; Trending** | Weekly drops, latest news and a daily trending board powered by what the community is reading and watching. |
+| ⚖️ **Compare** | Put your lists side by side with friends and see whose taste wins the debate. |
+| 💬 **Forum, Reviews &amp; Community Hub** | Rate and review titles, start discussions, and follow a live activity timeline and global chat. |
+| 🌍 **Multilingual &amp; Personal** | Search across titles and characters, switch languages, and tune everything from a single settings panel. |
+
+</details>
+
+<br />
+
+<p align="center">
+  <sub><b>MORE FROM THE LAB</b></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/omprasanna/MediaVault" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/-Self--hosted%20media%20downloader-0D1117?style=flat-square&amp;label=MediaVault&amp;labelColor=161B22&amp;logo=github&amp;logoColor=00F5FF" alt="MediaVault — self-hosted media downloader" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/omprasanna/password-manager" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/-Local%20credential%20vault-0D1117?style=flat-square&amp;label=Password%20Manager&amp;labelColor=161B22&amp;logo=github&amp;logoColor=F75C7E" alt="Password Manager — local credential vault" />
+  </a>
+</p>
+
+---
+
 ### 🛠️ Tech Stack &amp; Tools
 
 <div align="center">
