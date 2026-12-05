@@ -259,7 +259,7 @@
 <div align="center">
   <img src="./images/miyamura2.png" width="60" alt="Miyamura waving" />
   <br><br>
-  <a href="https://x.com/omprasannasahoo" target="_blank" rel="noopener noreferrer">
+  <a href="https://x.com/pop_anime_" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter) Profile" />
   </a>
   &nbsp;&nbsp;
