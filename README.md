@@ -63,7 +63,7 @@
 
 <p align="center">
   <a href="https://www.anitracker.me" target="_blank" rel="noopener noreferrer">
-    <img src="https://www.anitracker.me/anitracker-icon.png" width="110" alt="AniTracker logo" />
+    <img src="./images/anitracker-icon.png" width="110" alt="AniTracker logo" />
   </a>
 </p>
 
