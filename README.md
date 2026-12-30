@@ -1,6 +1,6 @@
 <!-- ============================================================
   GITHUB PROFILE README - OM PRASANNA SAHOO
-  Theme: Cyber Dark Minimalist (Tokyo Night / Neon Cyan & Rose)
+  Theme: Cyber Dark Minimalist (Tokyo Night / Neon Cyan)
   Target: Fully Responsive & Accessible on Desktop, Tablet, and Mobile
 ============================================================ -->
 
